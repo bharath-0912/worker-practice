@@ -4,7 +4,7 @@
  */
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "my-first-worker",
+	"name": "worker-practice",
 	"main": "src/index.js",
 	"compatibility_date": "2026-06-22",
 	"observability": {
