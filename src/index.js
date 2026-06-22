@@ -10,6 +10,8 @@
 
 export default {
 	async fetch(request, env, ctx) {
-		return new Response("Hello World!");
-	},
+		console.log(request,"111111111111111");
+		console.log(env,"222222222222222");
+		console.log(ctx,"333333333333333");
+		return new Response("Hello Worker!");	},
 };
